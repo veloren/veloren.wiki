@@ -12,7 +12,7 @@ Currently, the engine is a modular architecture split into parts with 3 parts in
 
 Henceforth, I refer to either the 'client' or 'server' as an 'endpoint system'.
 
-Currently, we make no use of ECS. Both `Server` and `Client` structures are mutex-locked reference-counted shared pointers hidden behind `ServerHandle` and `ClientHandle` structs respectively. This permits threaded execution of endpoint system code, but at a serious cost: since *all* data pertaining to an endpoint system is hidden behind a single mutex lock, meaning that performing any operation upon them locks the entire system until the operation completely. This is a *serious* architectural problem since it effectively forbids endpoint system updates occurring while their data is being accessed.
+Currently, we make no use of ECS. Both `Server` and `Client` structures are mutex-locked reference-counted shared pointers hidden behind `ServerHandle` and `ClientHandle` structs respectively. This permits threaded execution of endpoint system code, but at a serious cost: *all* data pertaining to an endpoint system is hidden behind a single mutex lock, meaning that performing any operation upon them locks the entire system until the operation completely. This is a *serious* architectural problem since it effectively forbids endpoint system updates occurring while their data is being accessed.
 
 Below is a minimal example of the current endpoint system architecture.
 
@@ -104,6 +104,14 @@ fn main() {
 
 In the above example, both threads can mutate the state that is relevant to them independently without concurrency problems. This is an adequate solution for most cases but has several fatal problems.
 
-1. Mutable data has to separated using a ridiculous number of mutexes to properly take advantage of concurrency
+1. Mutable data must be separated using a ridiculous number of mutexes to properly take advantage of concurrency
 
 2. Data structures that must be accessed by several threads frequently become a serious bottleneck, triggering a context switch upon access if another thread is currently holding its lock.
+
+To fix these problems, we can attempt the following solutions.
+
+1. Intelligently decide where to place mutexes to avoid unnecessary locks without overloading the codebase with mutexes (and hence potential deadlocks - something the Rust compiler *cannot* catch during compilation)
+
+2. Make 'shared' data structures (like entity lookup tables) as fast as possible to avoid holding a lock for very long. Careful use of `HashMap` vs `BTreeMap` may help solve this problem.
+
+3. Use a spinlock for accessing shared data structures to avoid triggering a thread context switch. This may have a significant performance improvement since the time required to use a shared data structure would be very small after implementing point (2).
