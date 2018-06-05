@@ -26,8 +26,8 @@ fn main() {
     // Create a new endpoint
     let mut endpoint = Arc::new(Mutex::new(Endpoint {
         state_data0: 0,
-        state_data1: 1,
-    });
+        state_data1: 0,
+    }));
 
     // Below, we have a minimal example of two concurrent threads attempting to read and write data in 'endpoint'
     // (we clone the endpoint reference so it can be used in the thread without moving the original reference)
@@ -50,15 +50,15 @@ fn main() {
 }
 ```
 
-As you can see, this model is problematic since it prevents either thread mutating - or even reading - the state of `endpoint` concurrently. Despite the use of threads, this is actually *more* expensive than the following naive example.
+As you can see, this model is problematic since it prevents either thread mutating - or even reading - the state of `endpoint` concurrently. Despite the use of threads, this is actually *more* expensive than the following naive example due to the overhead associated with locking a mutex.
 
 ```rust
 fn main() {
     // Create a new endpoint
     let mut endpoint = Arc::new(Mutex::new(Endpoint {
         state_data0: 0,
-        state_data1: 1,
-    });
+        state_data1: 0,
+    }));
 
     loop {
         endpoint.lock().unwrap().state_data0 += 1;
@@ -66,3 +66,44 @@ fn main() {
     }
 }
 ```
+
+# How we go about fixing these issues
+
+A possible short-term fix lies in wrapping the mutable state of the `Endpoint` in multiple mutexes. An example is shown below.
+
+```rust
+struct Endpoint {
+    state_data0: Mutex<u32>,
+    state_data1: Mutex<u32>,
+}
+
+fn main() {
+    // Create a new endpoint
+    let mut endpoint = Arc::new(Endpoint {
+        state_data0: Mutex::new(0),
+        state_data1: Mutex::new(0),
+    });
+
+    let tmp_endpoint = endpoint.clone();
+    thread::spawn(move || {
+        loop {
+            // Update example_data0
+            endpoint.state_data0.lock().unwrap() += 1;
+        }
+    });
+
+    let tmp_endpoint = endpoint.clone();
+    thread::spawn(move || {
+        loop {
+            // Update example_data0
+            endpoint.state_data1.lock().unwrap() += 1;
+        }
+    });
+}
+```
+
+In the above example, both threads can mutate the state that is relevant to them independently without concurrency problems. This is an adequate solution for most cases but has several fatal problems.
+
+1. Mutable data has to separated using a ridiculous number of mutexes to properly take advantage of concurrency
+
+2. Data structures that must be accessed by several threads frequently become a serious bottleneck, triggering a context switch upon access if another thread is currently holding its lock.
