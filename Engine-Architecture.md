@@ -118,4 +118,8 @@ To fix these problems, we can attempt the following solutions.
 
 # Relevant links with more information
 
-(https://github.com/reem/rust-scoped-pool)[A flexible thread pool providing scoped and static threads]
+[A flexible thread pool providing scoped and static threads](https://github.com/reem/rust-scoped-pool)
+
+[Support for parallelism and low-level concurrency in Rust](https://github.com/crossbeam-rs/crossbeam)
+
+[SPECS, an Entity Component System (ECS) for Rust](https://slide-rs.github.io/specs/)
