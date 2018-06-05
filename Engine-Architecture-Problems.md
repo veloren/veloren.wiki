@@ -104,7 +104,7 @@ fn main() {
 
 In the above example, both threads can mutate the state that is relevant to them independently without concurrency problems. This is an adequate solution for most cases but has several annoying problems.
 
-1. Mutable data must be separated using a ridiculous number of mutexes to properly take advantage of concurrency
+1. Mutable data must be separated using a large number of mutexes at almost every level of abstraction to properly take advantage of concurrency
 
 2. Data structures that must be accessed by several threads frequently become a serious bottleneck, triggering a context switch upon access if another thread is currently holding its lock.
 
