@@ -50,7 +50,7 @@ fn main() {
 }
 ```
 
-As you can see, this model is problematic since it prevents either thread mutating - or even reading - the state of `endpoint` concurrently. Despite the use of threads, this is actually *more* expensive than the following naive example due to the overhead associated with locking a mutex.
+As you can see, this model is problematic since it prevents either thread mutating - or even reading - the state of `endpoint` concurrently. Despite the use of threads, the example above is actually *more* performance-intensive than the following naive example due to the overhead associated with locking a mutex.
 
 ```rust
 fn main() {
