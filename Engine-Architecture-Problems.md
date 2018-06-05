@@ -102,7 +102,7 @@ fn main() {
 }
 ```
 
-In the above example, both threads can mutate the state that is relevant to them independently without concurrency problems. This is an adequate solution for most cases but has several fatal problems.
+In the above example, both threads can mutate the state that is relevant to them independently without concurrency problems. This is an adequate solution for most cases but has several annoying problems.
 
 1. Mutable data must be separated using a ridiculous number of mutexes to properly take advantage of concurrency
 
