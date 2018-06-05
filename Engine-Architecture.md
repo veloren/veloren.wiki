@@ -118,4 +118,4 @@ To fix these problems, we can attempt the following solutions.
 
 # Relevant links with more information
 
-![https://github.com/reem/rust-scoped-pool](A flexible thread pool providing scoped and static threads)
+(https://github.com/reem/rust-scoped-pool)[A flexible thread pool providing scoped and static threads]
