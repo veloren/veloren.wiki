@@ -10,6 +10,6 @@ First of all, let's focus on the principle of emergence. This is a metaphysical 
 
 The complex and intricate patterns produced in a snowflake are as a result of the simple physical rules that govern how molecules arrange themselves.
 
-![Broccoli](https://upload.wikimedia.org/wikipedia/commons/1/1b/Romanesco_Broccoli_detail_-_%281%29.jpg)
+![Broccoli](https://upload.wikimedia.org/wikipedia/commons/0/09/Romanesco_Broccoli_detail.jpg)
 
 The Romanesco Broccoli produces detailed and intricate fractal patterns on its surface as a result of simple rules encoded into its DNA.
