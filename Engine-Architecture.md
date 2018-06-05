@@ -36,7 +36,7 @@ fn main() {
     thread::spawn(move || {
         loop {
             // Update example_data0
-            endpoint.lock().unwrap().state_data0 += 1;
+            tmp_endpoint.lock().unwrap().state_data0 += 1;
         }
     });
 
@@ -44,7 +44,7 @@ fn main() {
     thread::spawn(move || {
         loop {
             // Update example_data0
-            endpoint.lock().unwrap().state_data1 += 1;
+            tmp_endpoint.lock().unwrap().state_data1 += 1;
         }
     });
 }
@@ -88,7 +88,7 @@ fn main() {
     thread::spawn(move || {
         loop {
             // Update example_data0
-            endpoint.state_data0.lock().unwrap() += 1;
+            tmp_endpoint.state_data0.lock().unwrap() += 1;
         }
     });
 
@@ -96,7 +96,7 @@ fn main() {
     thread::spawn(move || {
         loop {
             // Update example_data0
-            endpoint.state_data1.lock().unwrap() += 1;
+            tmp_endpoint.state_data1.lock().unwrap() += 1;
         }
     });
 }
@@ -123,3 +123,5 @@ To fix these problems, we can attempt the following solutions.
 [Support for parallelism and low-level concurrency in Rust](https://github.com/crossbeam-rs/crossbeam)
 
 [SPECS, an Entity Component System (ECS) for Rust](https://slide-rs.github.io/specs/)
+
+[Spin, a spinlock crate for Rust](https://github.com/mvdnes/spin-rs)
