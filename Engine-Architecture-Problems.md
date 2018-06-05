@@ -112,7 +112,7 @@ To fix these problems, we can attempt the following solutions.
 
 1. Intelligently decide where to place mutexes to avoid unnecessary locks without overloading the codebase with mutexes (and hence potential deadlocks - something the Rust compiler *cannot* catch during compilation)
 
-2. Make 'shared' data structures (like entity lookup tables) as fast as possible to avoid holding a lock for very long. Careful use of `HashMap` vs `BTreeMap` may help solve this problem.
+2. Make 'shared' data structures (like entity lookup tables) as fast as possible to avoid holding a lock for very long. Careful use of `HashMap` vs `BTreeMap` may help solve this problem. Protecting them using a `RwLock` instead of a simple mutex allows multiple threads to read the state at once.
 
 3. Use a spinlock for accessing shared data structures to avoid triggering a thread context switch. This may have a significant performance improvement since the time required to use a shared data structure would be very small after implementing point (2).
 
