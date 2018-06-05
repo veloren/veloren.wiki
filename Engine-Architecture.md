@@ -16,7 +16,7 @@ Currently, we make no use of ECS. Both `Server` and `Client` structures are mute
 
 Below is a minimal example of the current endpoint system architecture.
 
-```rs
+```rust
 struct Endpoint {
     state_data0: u32,
     state_data1: u32,
@@ -52,7 +52,7 @@ fn main() {
 
 As you can see, this model is problematic since it prevents either thread mutating - or even reading - the state of `endpoint` concurrently. Despite the use of threads, this is actually *more* expensive than the following naive example.
 
-```rs
+```rust
 fn main() {
     // Create a new endpoint
     let mut endpoint = Arc::new(Mutex::new(Endpoint {
