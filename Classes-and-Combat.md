@@ -83,7 +83,7 @@ _Elemental alternative: Air or Wood. Neither of these two elements really fit th
 
 # Equipment
 ## Overview
-Weapons and armor will have minimum stat requirements, as explained under Stats. All equipment can have modifiers, which can provide the player with buffs, add effects to the equipment, etc.
+Weapons and armor will have minimum stat requirements, as explained under Stats. All equipment can have modifiers, which can provide the player with buffs, add effects to the equipment, etc.. All equipment will also have a certain rarity: Poor (grey), Common (white), Uncommon (green), Rare (blue), Epic (purple), Legendary (orange), and Boss (yellow). Boss rarity items will only be dropped by boss level enemies.
 ## Weapons
 Weapons will have a number of different types. Currently, the types are undefined. They will likely fall along the lines of one handed, two handed, bow, staff, etc.
 ## Armor
