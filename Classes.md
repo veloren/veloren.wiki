@@ -1,4 +1,4 @@
-<em>Many of the classes on a stat specialty branch can be easily combined. A lot of classes seem to serve similar purposes, while being aesthetically different. The Melee and Ranged classes could easily benefit from being condensed, but the Magic class may suffer from lack of variety.</em>
+<em>Many of the classes on a stat specialty branches can be easily combined. A lot of classes seem to serve similar purposes, while being aesthetically different. The Melee and Ranged classes could easily benefit from being condensed, but the Magic class may suffer from lack of variety.</em>
 
 ## Overview
 All classes have one core stat, and three branches that each adopt a second stat focus. Each of these branches has two subclasses.  
