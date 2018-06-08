@@ -5,7 +5,10 @@
 <summary>Game Mechanics</summary>
 <br>
 
-+ [[Classes and Combat|Classes and Combat]]
++ [[Classes|Classes]]
++ [[Combat|Combat]]
++ [[Equipment|Equipment]]
++ [[Stats|Stats]]
 
 </details>
 <br>
