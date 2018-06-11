@@ -11,8 +11,10 @@
   + Magic
 + 27 armor sets (9 per class)
 + A bunch of weapons
+
 <details>
 <summary><h1>Assets Checklist</h1></summary>
+
 ## Equipment
 ### Armor
 + Common
