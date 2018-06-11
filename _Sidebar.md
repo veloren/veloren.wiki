@@ -33,12 +33,12 @@
 </details>
 <br>
 
-[[Glossary|Glossary]]
-<br>
-
 <details>
 <summary>Roadmap</summary>
 <br>
 
 + [[0.1.0|Roadmap - 0.1.0]]
 + [[1.0.0|Roadmap - 1.0.0]]
+</details>
+<br>
+[[Glossary|Glossary]]
