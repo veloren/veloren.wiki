@@ -6,13 +6,13 @@
 
 3) Imports from the standard library
 
-4) Imports from 3rd party crates
+4) Imports from 3rd party crates (
 
-5) Imports from other Veloren crates
+5) Imports from other Veloren crates (project)
 
-6) Imports from the root of this crates
+6) Imports from the root of this crate (local)
 
-7) Imports from this crate using `super::`
+7) Imports from this crate using `super::` (parent)
 
 As an example, the following is correct:
 
@@ -41,6 +41,9 @@ use std::time;
 use std::sync::{Arc, Mutex, RwLock, RwLockReadGuard, RwLockWriteGuard, Barrier};
 use std::collections::HashMap;
 use std::net::{ToSocketAddrs, TcpStream};
+
+// Library
+use coord::prelude::*;
 
 // Project
 use region::Entity;
