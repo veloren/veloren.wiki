@@ -1,12 +1,12 @@
 `use`, `mod` and `extern crate` statements should be ordered within a source file in the following order.
 
-1) `extern crate` statements (standard, third party, and then other veloren crates)
+1) `extern crate` statements (standard, third party, and then other veloren crates) (crates)
 
-2) Reexports
+2) Reexports (reexport)
 
-3) Imports from the standard library
+3) Imports from the standard library (standard)
 
-4) Imports from 3rd party crates (
+4) Imports from 3rd party crates (library)
 
 5) Imports from other Veloren crates (project)
 
