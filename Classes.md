@@ -58,7 +58,7 @@ The Hunter is the second of the two Ranged Strength subclasses. They are a damag
 <p align="center">
 	<img alt="Magic Skill Tree" src="https://raw.github.com/veloren/game/master/misc/magicskilltree.png">
 </p>
-The Magic class has a focus on the Intelligence stat. _This class is in the most flux at the moment, with a couple alternatives for subclasses. The original magic tree written for this idea had six highly individual classes with a more individualistic focus. The newer alternative idea is six elemental classes with a more cohesive theme. The elements would fit most of the classes that were already listed._
+The Magic class has a focus on the Intelligence stat. <em>This class is in the most flux at the moment, with a couple alternatives for subclasses. The original magic tree written for this idea had six highly individual classes with a more individualistic focus. The newer alternative idea is six elemental classes with a more cohesive theme. The elements would fit most of the classes that were already listed.</em>
 
 ### Strength  
 #### Warlock
