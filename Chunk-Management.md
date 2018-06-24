@@ -1,0 +1,3 @@
+Chunk management much be synchronised on server and client side
+
+Both server and client should have a `ChunkManager` (or similar) structure that keeps track of "registered" chunks. When a client wants to move into a new area, they send a "chunk register request" to the server, telling them that from now on all updates to that chunk should be sent to them. When they leave an area, they should send a "chunk deregister request" to stop receiving updates
