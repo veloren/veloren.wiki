@@ -38,6 +38,17 @@ fn main() {
 }
 ```
 
+## Advantages
+
+- More ergonomic code that can be understood by anybody (because it's not some insane state machine)
+- Highly parallel
+- Easy to synchronise
+
+## Disadvantages
+
+- Possible overhead for threads (likely not much, and no more than the current architecture)
+- Requires quite a bit of refactoring
+
 # Network Messaging
 
 In addition, I propose that we design the networking protocol around a command/reply architecture in which all messages are one of the following classes of message.
@@ -70,3 +81,14 @@ for cmd in self.postbox.recv_cmds() {
     };
 }
 ```
+
+## Advantages
+
+- Simpler to keep track of communication between client and server
+- No need for a massive state machine complicating the code (it's all hidden away)
+- Mixes well with @xMAC94x's message changes
+
+## Disadvantages
+
+- Some overhead (minimal)
+- Requires the work thread proposal above to be really powerful
