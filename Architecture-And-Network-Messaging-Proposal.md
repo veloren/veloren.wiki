@@ -12,8 +12,9 @@ impl Client {
         // Spawns a new thread for the task 'f'
     }
 
+    // This 'run' function is a work function
     fn run(&self) {
-        // This work handles network command packets (see networking proposal below)
+        // This work closure handles network command packets (see networking proposal below)
         let net_work = self.do(|c| {
             // See networking proposal below
             for cmd in self.postbox.recv_cmds() {
@@ -21,7 +22,7 @@ impl Client {
             }
         });
 
-        // This work regularly ticks the client
+        // This work closure regularly ticks the client
         let tick_work = self.do(|c| {
             loop {
                 // Perform a game tick here
