@@ -64,7 +64,7 @@ The equivalent code on the server side may be...
 for cmd in self.postbox.recv_cmds() {
     match cmd.msg {
         GetChunkDataCmd { pos } => {
-            self.postbox.reply_to(cmd, ChunkDataReply { data: /* Insert chunk data here */ });
+            self.postbox.reply_to(cmd, ChunkDataReply { /* Insert chunk data here */ });
         },
         _ => {},
     };
