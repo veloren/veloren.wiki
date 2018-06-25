@@ -13,13 +13,15 @@ impl Client {
     }
 
     fn run(&self) {
+        // This work handles network command packets (see networking proposal below)
         let net_work = self.do(|c| {
             // See networking proposal below
-            for net_cmd in self.postbox.recv_cmds() {
+            for cmd in self.postbox.recv_cmds() {
                 // Process command messages here
             }
         });
 
+        // This work regularly ticks the client
         let tick_work = self.do(|c| {
             loop {
                 // Perform a game tick here
@@ -28,13 +30,16 @@ impl Client {
         });
 
         // Wait for both network and tick work to complete
+        // Since the net_work and tick_work are both sub-works
+        // within the 'run' work, we need to wait for them to
+        // complete before the 'run' work can be considered finished
         self.await_many([net_work, tick_work]);
     }
 }
 
 fn main() {
     let client = Client::new();
-    client.do(|c| c.run()).await();
+    client.do(|c| c.run()).await(); // Here, we give the client its first piece of work to do: running itself
 }
 ```
 
