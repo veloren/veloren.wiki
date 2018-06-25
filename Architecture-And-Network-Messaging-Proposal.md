@@ -1,3 +1,5 @@
+# Work threads
+
 I propose that we move to a thread-driven architecture in which each unit of work is a single function and that each function performing work lives the entire duration of that work.
 
 ```rust
@@ -12,6 +14,7 @@ impl Client {
 
     fn run(&self) {
         let net_work = self.do(|c| {
+            // See networking proposal below
             for net_cmd in self.postbox.recv_cmds() {
                 // Process command messages here
             }
@@ -35,8 +38,35 @@ fn main() {
 }
 ```
 
-In addition, I propose that we design the networking protocol around a command/response architecture in which all messages are one of the following classes of message.
+# Network Messaging
+
+In addition, I propose that we design the networking protocol around a command/reply architecture in which all messages are one of the following classes of message.
 
 - **Command**: Messages that request some action to be performed (either a state change of a receiver, or an information query)
 
-- **Response**: Messages that provide information as a result of either a **command* message or a **query** message
+- **Reply**: Messages that provide information as a result of either a **command* message or a **query** message
+
+Each client/server link is composed of two 'postboxes', one on the server side and the other on the client side. Postboxes are abstractions above a low-level networking protocol that allow command and response messages to be managed transparently. Some example code is shown below.
+
+The following code may appear in a work thread...
+
+```rust
+// Request chunk 
+let query = self.postbox.send_cmd(GetChunkDataCmd { pos: vec2!(2, 3) });
+let response = self.postbox.await_reply(query);
+
+do_something_with(response.msg);
+```
+
+The equivalent code on the server side may be...
+
+```rust
+for cmd in self.postbox.recv_cmds() {
+    match cmd.msg {
+        GetChunkDataCmd { pos } => {
+            self.postbox.reply_to(cmd, ChunkDataReply { data: /* Insert chunk data here */ });
+        },
+        _ => {},
+    };
+}
+```
