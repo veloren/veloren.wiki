@@ -64,7 +64,7 @@ In addition, I propose that we design the networking protocol around a command/r
 
 - **Command**: Messages that request some action to be performed (either a state change of a receiver, or an information query)
 
-- **Reply**: Messages that provide information as a result of either a **command* message or a **query** message
+- **Reply**: Messages that provide information as a result of either a **command** message or a **query** message
 
 Each client/server link is composed of two 'postboxes', one on the server side and the other on the client side. Postboxes are abstractions above a low-level networking protocol that allow command and response messages to be managed transparently. Some example code is shown below.
 
