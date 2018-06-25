@@ -43,6 +43,7 @@ fn main() {
 - More ergonomic code that can be understood by anybody (because it's not some insane state machine)
 - Highly parallel
 - Easy to synchronise
+- Extensible, easy to build a mod system on top
 
 ## Disadvantages
 
