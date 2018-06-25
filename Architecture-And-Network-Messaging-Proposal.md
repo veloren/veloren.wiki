@@ -39,7 +39,8 @@ impl Client {
 
 fn main() {
     let client = Client::new();
-    client.do(|c| c.run()).await(); // Here, we give the client its first piece of work to do: running itself
+    // Here, we give the client its first piece of work to do: running itself
+    client.do(|c| c.run()).await();
 }
 ```
 
