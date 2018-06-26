@@ -101,3 +101,55 @@ for cmd in self.postbox.recv_cmds() {
 
 - Some overhead (minimal)
 - Requires the work thread proposal above to be really powerful
+
+# Examples
+
+Handling server-side messages asynchronously and ergonomically
+
+```rust
+impl Server {
+    // If we don't have the chunk at a particular position cached, generate it from scratch.
+    // Send the chunk's data back to the sender
+    fn relay_chunk(&self, stamp: MsgStamp, pos: Vec2i) {
+        let chunk = match self.chunk_mgr().at(pos) {
+            Some(chunk) => chunk,
+            None => {
+                let chunk = Chunk::gen_at(pos);
+                self.chunk_mgr().set(pos, chunk);
+                chunk
+            },
+        };
+
+        self.mailbox.reply_to(stamp, ClientMail::ChunkData { data: chunk.compress() });
+    }
+
+    // Handle one new piece of incoming mail
+    fn handle_mail(&self) -> bool {
+        // Receive
+        let (stamp, payload) = self.mailbox.recv();
+        // Handle messages asynchronously
+        match payload {
+            ServerMail::GetChunkData { pos } => self.do_once(move |s| relay_chunk(stamp, pos)),
+            // ...etc.
+            _ => {},
+        }
+        self.running()
+    }
+
+    // Perform a single server tick
+    fn tick(&self) -> bool {
+
+        // Place tick update code here
+
+        self.timer.next_tick(1.0 / 60.0);
+        self.running()
+    }
+
+    fn start(&self) {
+        await_many([
+            self.do_repeat(|s| s.handle_mail()),
+            self.do_repeat(|s| s.tick()),
+        ]);
+    }
+}
+```
