@@ -8,8 +8,6 @@ Veloren is a multiplayer voxel RPG written in Rust. Veloren takes inspiration fr
 
 ## Useful Links
 
-On this wiki you'll find information about the current status of development, past and upcoming releases, plans for the future of the project, and how to get involved in the development process.
-
 ## [Current Status](status)
 
 See here for a list of Veloren's features and what we're working on right now.
