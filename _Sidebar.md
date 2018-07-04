@@ -24,9 +24,10 @@
 <br>
 
 <details>
-<summary>Technical Writeups</summary>
+<summary>Developer's Corner</summary>
 <br>
 
++ [[Introduction|Introduction to Developers]]
 + [[Engine Architecture Problems|Engine Architecture Problems]]
 + [[World Generation And Emergent Behaviour|World Generation And Emergent Behaviour]]
 + [[Networking|Networking]]
