@@ -2,9 +2,11 @@
 	<img alt="Veloren" src="https://raw.github.com/veloren/game/master/misc/logo.png">
 </p>
 
-## Welcome To The Veloren Wiki
+## Welcome To Veloren
 
 Veloren is a multiplayer voxel RPG written in Rust. Veloren takes inspiration from games such as Cube World, Minecraft and Dwarf Fortress. The game is currently under heavy development, but is playable.
+
+## Useful Links
 
 On this wiki you'll find information about the current status of development, past and upcoming releases, plans for the future of the project, and how to get involved in the development process.
 
