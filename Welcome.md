@@ -4,7 +4,7 @@
 
 ## Welcome To The Veloren Wiki
 
-Here you'll find information about the current status of development, past and upcoming releases, how to get involved in the development process, and plans for the future of the project.
+Here you'll find information about the current status of development, past and upcoming releases, plans for the future of the project, and how to get involved in the development process.
 
 ## [Current Status](status)
 
