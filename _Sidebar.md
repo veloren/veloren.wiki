@@ -45,7 +45,8 @@
 + [[1.0.0|Roadmap 1.0.0]]
 </details>
 <br>
-[[FAQ|FAQ]]
 
+[[FAQ|FAQ]]
 <br>
+
 [[Glossary|Glossary]]
