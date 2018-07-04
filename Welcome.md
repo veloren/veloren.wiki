@@ -1,1 +1,5 @@
-Welcome to the Veloren wiki. Here you'll find information about the current status of development, past and upcoming releases, how to get involved in the development process, and plans for the future of the project.
+Welcome to the Veloren wiki.
+
+Here you'll find information about the current status of development, past and upcoming releases, how to get involved in the development process, and plans for the future of the project.
+
+[Test](test.com)
