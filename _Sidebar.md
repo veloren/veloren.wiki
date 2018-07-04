@@ -46,5 +46,6 @@
 </details>
 <br>
 [[FAQ|FAQ]]
+
 <br>
 [[Glossary|Glossary]]
