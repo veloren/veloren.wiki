@@ -27,7 +27,7 @@
 <summary>Developer's Corner</summary>
 <br>
 
-+ [[Introduction|Introduction to Developers]]
++ [[Introduction|Introduction for Developers]]
 + [[Crates|Crates]]
 + [[Engine Architecture Problems|Engine Architecture Problems]]
 + [[World Generation And Emergent Behaviour|World Generation And Emergent Behaviour]]
