@@ -1,45 +1,29 @@
-# Verloren
+<p align="center">
+	<img alt="Veloren" src="https://raw.github.com/veloren/game/master/misc/logo.png">
+</p>
 
----
+## Welcome To Veloren
 
-Welcome to the Verloren developer wiki! We'll be documenting the design of Verloren and the structure of both the engine and other tools.
+Veloren is a multiplayer voxel RPG written in Rust. Veloren takes inspiration from games such as Cube World, Minecraft and Dwarf Fortress. The game is currently under heavy development, but is playable.
 
-### 'Core' crates
+## Useful Links
 
-#### `client`
+### [Current Status](status)
 
-The client crate. Used by client 'frontends' to manage all the low-level details of running a Veloren client like handling the server connection, entity physics predictions, terrain updates, etc.
+See here for a list of Veloren's features and what we're working on right now.
 
-#### `server`
+### [Releases](releases)
 
-The server crate. Like the `client` crate, it's used by server frontends to manage the low-level details of running a Veloren server like handling client connections, entity physics, terrain generation, world simulation, etc.
+See here for a list of past releases.
 
-#### `world`
+### [Future Plans](future)
 
-This crate provides code that relates to large-scale world generation and simulation. It contains code that manages weather systems, the virtual economy, quest generation, civilisation simulation, etc. Currently, it is only used by the `server` crate, but we're keeping it separate since we anticipate that it may be used by third-party tools.
+See here for information about Veloren's development roadmap.
 
-#### `region`
+### [How To Contribute](contribute)
 
-This crate provides code that relates to local world simulation (i.e: that which occurs close to a player). It contains code that manages entity physics, chunk updates, NPC AI, etc. It is used by both the `client` and `server` crates.
+See here for information on how you can get involved in shaping Veloren's future. You don't have to know how to program to contribute!
 
-#### `network`
+## Credit
 
-This crate provides code to manage networking on both the client and server ends. It includes things like connection management, packet serialization/deserialization, etc. It is used by both the `client` and `server` crates.
-
-### 'Frontend' crates
-
-#### `headless`
-
-This crate is a simple 'headless' (i.e: chat only) client frontend that connects to a server and allows the player to send and receive chat messages without having a physical character in the world. It uses the `client` crate.
-
-#### `voxygen`
-
-The `voxygen` crate contains the official 3D frontend for Veloren. It allows players to connect to servers, play as a character within those servers, and will eventually also support single player worlds via the network abstraction within the `network` crate (note: this isn't implemented yet). It uses the `client` crate. It uses the `server` crate.
-
-#### `server-cli`
-
-This crate is a simple command-line interface (CLI) server frontend. It allows the hosting of a server in a headless environment such as a dedicated server.
-
-#### `server-gui` (not yet implemented)
-
-This crate is a graphical user interface (GUI) server frontend. It allows the hosting of a server front an ordinary desktop PC with minimal effort and is designed for use by ordinary players wanting to host a server. It uses the `server` crate.
+Many thanks to everyone that has contributed to Veloren's development, provided ideas, crafted art, composed music, hunted bugs, created tools and supported the project.
