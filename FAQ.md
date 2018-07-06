@@ -21,3 +21,7 @@ Rust's compiler uses LLVM to target most major hardware platforms. By using Carg
 ### Rust is well-designed
 
 Rust's syntax is designed to be user-friendly (wherever it can without compromising on features) and well-suited to system programming. Its unique combination of low-level control and safety makes it perfect for building both game engines and high-level game logic.
+
+## Why so many crates?
+
+Veloren is designed in a modular manner. The various crates (libraries, for those not acquainted with Rust) of the project try to make no assumptions about what they will be used by and how.
