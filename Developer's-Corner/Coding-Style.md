@@ -57,7 +57,7 @@ use player::Player;
 use callbacks::Callbacks;
 ```
 ## Getting and setting data
-Rust has a lot of options when it comes to passing member data in and out of structs. Data can be copied, "borrowed" as a reference, or moved. The methods for doing so have standardized names throughout the project.
+There are a lot of options when it comes to passing member data in and out of structs. Data can be copied, "borrowed" as a reference, or moved. The methods for doing so have standardized names throughout the project.
 
 In most cases, you should use borrows:
 
