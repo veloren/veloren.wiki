@@ -1,4 +1,4 @@
-## Introduction
+## Overview
 Welcome to the Verloren developer wiki! We'll be documenting the design of Verloren and the structure of both the engine and other tools.
 
 Veloren is a procedurally generated, simulated world role playing exploration adventure voxel game (that's quite a mouthful, isn't it?). The project was initially meant to be a simple Cube World clone, but has evolved into its own game, with a greater focus on ~~having updates~~ world simulation and depth as opposed to a focus on infinite generation.
