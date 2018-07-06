@@ -75,7 +75,7 @@ If you cannot avoid copying or moving, you can use `get` and `set` methods:
 
 ---
 
-You should almost never move member data out of a struct. In the extremely rare case where there is no alternative, you can make a `take` method:
+You should almost never need to move member data out of a struct. In the extremely unlikely event where your design requires you to consume member data, you can make a `take` method:
 
 `.take_member()` for methods that consume the struct and return the member by value (edited)
 
