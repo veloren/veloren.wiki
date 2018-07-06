@@ -9,44 +9,24 @@ Veloren is a procedurally generated, simulated world role playing exploration ad
 
 This project is written in [Rust](https://www.rust-lang.org/en-US/), a relatively new language developed by Mozilla. The [Rust Book](https://doc.rust-lang.org/book/second-edition/index.html) is a great resource for learning the language, and all of the external crates in the project have documentation on [docs.rs](https://docs.rs).
 
-## Crates
-This project is designed to be modular, both for ease of developing and with the goal of anyone else being able to use our crates. The crates are listed in 
-### 'Core' crates
+## Setup
+Like any cross-platform project, the build process is slightly different on every platform. Each step will have an entry for each platform if necessary.
+#### Step 1: Install and configure Rust
+The first step on any machine is to install rust. If you've already installed rust, then skip this step.
 
-#### `client`
+You can install rust on any platform by following the instructions on [rustup.rs](https://rustup.rs/). *Note: Some linux distributions may have rustup in their official repos. For example, you can install rustup on Arch Linux using `sudo pacman -S rustup`.*
 
-The client crate. Used by client 'frontends' to manage all the low-level details of running a Veloren client like handling the server connection, entity physics predictions, terrain updates, etc.
+This project uses the nightly version of Rust. Once you have rustup installed, run
+```
+rustup default nightly
+```
+to be sure that you are using the nightly build.
+#### Step 2: Build the project
+Currently, there are 3 crates (libraries) that you can run: `server-cli`, `headless`, and `voxygen`. To run any of them, open a terminal in their directory (`game/server-cli`, `game/headless`, or `game/voxygen`) and run
+```
+cargo run
+```
+Cargo (Rust's dependency manager) will automatically download and compile any dependencies.
 
-#### `server`
-
-The server crate. Like the `client` crate, it's used by server frontends to manage the low-level details of running a Veloren server like handling client connections, entity physics, terrain generation, world simulation, etc.
-
-#### `world`
-
-This crate provides code that relates to large-scale world generation and simulation. It contains code that manages weather systems, the virtual economy, quest generation, civilisation simulation, etc. Currently, it is only used by the `server` crate, but we're keeping it separate since we anticipate that it may be used by third-party tools.
-
-#### `region`
-
-This crate provides code that relates to local world simulation (i.e: that which occurs close to a player). It contains code that manages entity physics, chunk updates, NPC AI, etc. It is used by both the `client` and `server` crates.
-
-#### `network`
-
-This crate provides code to manage networking on both the client and server ends. It includes things like connection management, packet serialization/deserialization, etc. It is used by both the `client` and `server` crates.
-
-### 'Frontend' crates
-
-#### `headless`
-
-This crate is a simple 'headless' (i.e: chat only) client frontend that connects to a server and allows the player to send and receive chat messages without having a physical character in the world. It uses the `client` crate.
-
-#### `voxygen`
-
-The `voxygen` crate contains the official 3D frontend for Veloren. It allows players to connect to servers, play as a character within those servers, and will eventually also support single player worlds via the network abstraction within the `network` crate (note: this isn't implemented yet). It uses the `client` crate. It uses the `server` crate.
-
-#### `server-cli`
-
-This crate is a simple command-line interface (CLI) server frontend. It allows the hosting of a server in a headless environment such as a dedicated server.
-
-#### `server-gui` (not yet implemented)
-
-This crate is a graphical user interface (GUI) server frontend. It allows the hosting of a server front an ordinary desktop PC with minimal effort and is designed for use by ordinary players wanting to host a server. It uses the `server` crate.
+#### Step 3: Contribute!
+Congratulations! You've built and run the project! Now it's time to start contributing. Fire up your favorite text editor and explore the [[crates|Crates]].
