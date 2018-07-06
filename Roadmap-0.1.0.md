@@ -9,9 +9,11 @@
     - [x] X/Y movement
     - [x] Velocity
     - [x] Gravity
+    - [ ] Jumping
     - [ ] Proper collision system
 - [x] Single cube as player model
     - [x] We went a step further: basic player model
+- [x] Customizable key bindings
 - [ ] Simple connected/disconnected server events, including entity updates
     - [x] Connection, disconnection
     - [x] Chat messages
