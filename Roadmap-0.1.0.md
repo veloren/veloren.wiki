@@ -1,19 +1,15 @@
-# 0.1.0
-
-## Features
-
 - [x] Basic world/chunk generation
     - [x] Client-side chunk generation
     - [x] Minor optimisation
+- [x] Customizable key bindings
+- [x] Single cube as player model
+    - [x] We went a step further: basic player model
 - [ ] Basic player movement
     - [x] X/Y movement
     - [x] Velocity
     - [x] Gravity
     - [ ] Jumping
     - [ ] Proper collision system
-- [x] Single cube as player model
-    - [x] We went a step further: basic player model
-- [x] Customizable key bindings
 - [ ] Simple connected/disconnected server events, including entity updates
     - [x] Connection, disconnection
     - [x] Chat messages
@@ -21,6 +17,9 @@
 - [ ] User interface
     - [ ] Chat interface
     - [ ] Ability to connect to server using UI
+- [ ] Headless client
+    - [x] Create headless client
+    - [ ] Implement backspace in headless
 - [ ] Repo Management
     - [ ] evaluate whats needed for gitlab (because if we do it now we have a short buffer to test it fully productive, to revert in case it doesnt fit before 0.2.0 start)
     - [ ] code style (evaluate all of them and check if anything needs to be done here)
