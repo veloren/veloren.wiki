@@ -1,10 +1,6 @@
-# Verloren
-
----
-
+## Introduction
 Welcome to the Verloren developer wiki! We'll be documenting the design of Verloren and the structure of both the engine and other tools.
 
-## Introduction
 Veloren is a procedurally generated, simulated world role playing exploration adventure voxel game (that's quite a mouthful, isn't it?). The project was initially meant to be a simple Cube World clone, but has evolved into its own game, with a greater focus on ~~having updates~~ world simulation and depth as opposed to a focus on infinite generation.
 
 This project is written in [Rust](https://www.rust-lang.org/en-US/), a relatively new language developed by Mozilla. The [Rust Book](https://doc.rust-lang.org/book/second-edition/index.html) is a great resource for learning the language, and all of the external crates in the project have documentation on [docs.rs](https://docs.rs).
