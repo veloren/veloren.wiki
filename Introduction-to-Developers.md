@@ -30,3 +30,5 @@ Cargo (Rust's dependency manager) will automatically download and compile any de
 
 #### Step 3: Contribute!
 Congratulations! You've built and run the project! Now it's time to start contributing. Fire up your favorite text editor and explore the [[crates|Crates]].
+
+## TODO: Contributing
