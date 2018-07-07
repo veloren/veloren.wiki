@@ -2,3 +2,4 @@
 # Overview
 Assets will be imported into the game in order to load a range of features including the player, macrostructures, weapons, flora, spells, enemies and many more. Art assets will be primarily discussed on this page, with details involving music and sound effects coming at a later time. 
 # Magicavoxel
+Magicavoxel is the primary program which will be used to create art assets for Veloren. The program is a lightweight 8-bit editor, featuring an interactive ray tracing renderer. The program is free to use and requires no commercial license. 
