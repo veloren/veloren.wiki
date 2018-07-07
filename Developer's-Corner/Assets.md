@@ -1,1 +1,2 @@
+<em>Disclaimer: Everything on these pages is subject to change. The information on this page will likely change several times throughout the course of development. All discussion and suggestions can be found on the [Discord](https://discord.gg/kjwJwjK).</em>
 # Overview
