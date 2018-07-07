@@ -4,3 +4,5 @@ Assets will be imported into the game in order to load a range of features inclu
 # Magicavoxel
 Magicavoxel is the primary program which will be used to create art assets for Veloren. The program is a lightweight 8-bit editor, featuring an interactive ray tracing renderer. The program is free to use and requires no commercial license. It provides the tools to not only easily produce models but also to rapidly edit models to create variants in a highly streamlined process.
 # .vox format
+For the time being, artists will produce art files in a .vox format for import into the game. This lightweight format saves the geometry and color for our game models, and critically will also store the "palette" that was used to create the model, consisting of a 256 color grid containing the RGB data for every color that is utilized in the model (and any remaining, unused colors). Importantly, the location within the palette will be known by the program for each color within the model, which allows us to assign specific properties for those palette locations. Read below for further details about how this is advantageous.
+# The Palette and You
