@@ -1,15 +1,14 @@
-[[Home|Home]]
-<br>
+[Home](Home)
 
 <details>
 <summary>Game Mechanics</summary>
 <br>
 
-+ [[Overview|Mechanics: Overview]]
-+ [[Classes|Classes]]
-+ [[Combat|Combat]]
-+ [[Equipment|Equipment]]
-+ [[Stats|Stats]]
+- [Overview](Game-Mechanics/Overview)
+- [Classes](/Game-Mechanics/Classes)
+- [Combat](/Game-Mechanics/Combat)
+- [Equipment](/Game-Mechanics/Equipment)
+- [Stats](/Game-Mechanics/Stats)
 
 </details>
 <br>
@@ -18,7 +17,7 @@
 <summary>Lore</summary>
 <br>
 
-+ *WIP*
+- *WIP*
 
 </details>
 <br>
@@ -27,27 +26,21 @@
 <summary>Developer's Corner</summary>
 <br>
 
-+ [[Introduction|Introduction for Developers]]
-+ [[Crates|Crates]]
-+ [[Engine Architecture Problems|Engine Architecture Problems]]
-+ [[World Generation And Emergent Behaviour|World Generation And Emergent Behaviour]]
-+ [[Networking|Networking]]
-+ [[Ordering import-statements in source code|Ordering-import-statements-in-source-code]]
-+ [[Getter-Setter|Getter-Setter]]
+- [Introduction](/Developer's-Corner/Introduction)
+- [Crates](/Developer's-Corner/Crates)
+- [Engine Architecture Problems](/Developer's-Corner/Engine-Architecture-Problems)
+- [World Generation And Emergent Behaviour](/Developer's-Corner/World-Generation-And-Emergent-Behaviour)
+- [Networking](/Developer's-Corner/Networking)
+- [Ordering import-statements in source code](/Developer's-Corner/Ordering-import-statements-in-source-code)
+- [Getter-Setter](/Developer's-Corner/Getter-Setter)
 
 </details>
 <br>
 
 <details>
-<summary>Roadmap</summary>
+<summary>Appendix</summary>
 <br>
-
-+ [[0.1.0|Roadmap 0.1.0]]
-+ [[1.0.0|Roadmap 1.0.0]]
+- [FAQ](/Appendix/FAQ)
+- [Glossary](/Appendix/Glossary)
+- [Status](/Appendix/Status)
 </details>
-<br>
-
-[[FAQ|FAQ]]
-<br>
-
-[[Glossary|Glossary]]
