@@ -28,3 +28,32 @@ Cargo (Rust's dependency manager) will automatically download and compile any de
 Congratulations! You've built and run the project! Now it's time to start contributing. Fire up your favorite text editor and explore the [[crates|Crates]].
 
 ## TODO: Contributing
+
+### Provide a gitlab runner
+If you have a spare computer or vhost you can help the veloren team by providing a gitlab runner to increase test speed for developers.
+Follow the following steps on your machine. Keep in mind that this basically allows remote execution of any code on your machine.
+1. Install gitlab runner on your host: https://docs.gitlab.com/runner/install/linux-repository.html
+2. Follow all steps for comiling the project like descriped above. make sure you can compile the code as gitlab-runner user
+3. install gcc crosscompiler for windows, zip and code coverage
+```bash
+# on ubuntu these packages are requiered
+sudo apt-get install gcc-mingw-w64-x86-64 zip libssl-dev pkg-config cmake zlib1g-dev libncurses5-dev -y
+rustup target add x86_64-pc-windows-gnu
+```
+(https://stackoverflow.com/a/39184296/4311928)
+
+4. put in `~/.cargo/config` of gitlab-runner user:
+```bash
+[target.x86_64-pc-windows-gnu]
+linker = "x86_64-w64-mingw32-gcc"
+ar = "x86_64-w64-mingw32-gcc-ar"
+```
+5. get a Iphlpapi.dll from windows and put it here: `~/.multirust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-pc-windows-gnu/lib`
+	make sure only the I is capital. if you have no windows to get this file, ask in the discord chat
+6. register your runner https://docs.gitlab.com/runner/register/
+	- https://gitlab.com
+	- take the token from: https://gitlab.com/veloren/game/settings/ci_cd
+	- description: veloren < your-user-name >
+	- tags: <none, just press enter>
+	- executor: shell
+7. check of your runner appears here: https://gitlab.com/veloren/game/settings/ci_cd
