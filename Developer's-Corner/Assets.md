@@ -24,3 +24,7 @@ Different types of assets will be different sizes, and more importantly will hol
 
 # Weapons and Armor
 Weapons and armor will be created in line with what the classes and combat for the game will require. Sizing constraints are important here in order to ensure uniformity across models, maintain consistency of hitboxes and allow for proper animation. 
+
+Some equipment has unique rules which are important to be familiar with:
+
+Weapons: [X= 12 and below] [Y= 12 and below] [Z= 32 and below] <em>This is for a large weapon, stay below these constraints</em>
