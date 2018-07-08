@@ -21,3 +21,6 @@ Last, four positions are dedicated to "foundation" material, which will be place
 
 # Scaling
 Different types of assets will be different sizes, and more importantly will hold different levels of detail. Currently we work with two scales, though as we continue development and get into visual tests, we will likely need to expand into additional scales. For now, however, the two scales used are landscape voxels and mini voxels, which are large and small, respectively. Landscape voxels are what we've discussed so far, they form the terrain, trees, rocks, buildings and others, while mini voxel formations include the player itself, weapons, non-contact assets such as flora, enemies, NPCs and others. Models created in the large and small scales are identical in every way except for their config files, which are used to tell the engine how to interpret the scale of the file. 
+
+# Weapons and Armor
+Weapons and armor will be created in line with what the classes and combat for the game will require. Sizing constraints are important here in order to ensure uniformity across models, maintain consistency of hitboxes and allow for proper animation. 
