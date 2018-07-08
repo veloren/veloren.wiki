@@ -27,4 +27,8 @@ Weapons and armor will be created in line with what the classes and combat for t
 
 Some equipment has unique rules which are important to be familiar with:
 
-Weapons: [X= 12 and below] [Y= 12 and below] [Z= 32 and below] <em>This is for a large weapon, stay below these constraints</em>
+Weapons: [X= 12 and below] [Y= 12 and below] [Z= 32 and below] <em>The maxes are for a large weapon, stay below these constraints</em>
+
+Chestpieces: [X= 10] [Y= 7] [Z= 11] Your model should be these sizes for chestpieces, though you can edit and remove individual voxels, the model shouldn't get smaller or bigger, it should extend out to these boundaries.
+
+Shoulders, gloves, boots: Use the .vox templates. For these type of models, we are using set 3d models for simplicity, uniformity and ease of creation. You will be able to find variants in shapes of these models, and may edit the colors of these models to make them unique.
