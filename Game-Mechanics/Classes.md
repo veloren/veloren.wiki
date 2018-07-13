@@ -15,20 +15,26 @@ The Melee class has a focus on the Strength stat. <em>This class encompasses bot
 
 #### Assassin
 The Assassin is the first of the two Melee Dexterity subclasses. They are a stealth and critical hit focused class, with the ability to turn invisible for a limited amount of time and bonuses to critical hit ratio.
+
 #### Duelist
 The Duelist is the second of the two Melee Dexterity subclasses. They are a dual-wielding focused class, with skills that benefit wielding two melee weapons.
+
 ### Strength
 
 #### Beserker
 The Beserker is the first of the two Melee Strength subclasses. They are a two-handed focused class, with skills that benefit wielding a two-handed weapon.
+
 #### Knight
 The Knight is the second of the two Melee Strength subclasses. They are a sword-and-shield focused class, with skills that benefit wielding a sword and shield.
+
 ### Intelligence
 
 #### Paladin
 The Paladin is the first of the two Melee Intelligence subclasses. They are a support focused class, with skills that buff and heal allied players.
+
 #### Battlemage
 The Battlemage is the second of the two Melee Intelligence subclasses. They are a magic focused class, with skills that enhance their weapon's power and attributes.
+
 </details>
 
 
