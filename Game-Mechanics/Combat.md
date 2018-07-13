@@ -1,5 +1,5 @@
 ## Overview
-
+Combat is one of the core gameplay aspects of Veloren. The combat in Veloren is designed to be simple enough to pick up and understand, but deep enough to provide more avid players the ability to experiment and optimize their build and style.
 ## Movement
 The player will be able to jump, roll, walk, glide, and ride mounts while in combat. Gliding and mounting will not be changed for combat until it becomes a balance problem.
 ## Power
