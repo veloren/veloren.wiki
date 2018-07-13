@@ -11,30 +11,22 @@ Adjacent classes have overlapping skills that allow the player to branch off of 
 </p>
 The Melee class has a focus on the Strength stat. <em>This class encompasses both rogue-like and warrior-like classes, for simplicity's sake.</em>
 
-### Dexterity
-
-#### Assassin
+<h3>Dexterity</h3>
+<h4>Assassin</h4>
 The Assassin is the first of the two Melee Dexterity subclasses. They are a stealth and critical hit focused class, with the ability to turn invisible for a limited amount of time and bonuses to critical hit ratio.
-
-#### Duelist
+<h4>Duelist</h4>
 The Duelist is the second of the two Melee Dexterity subclasses. They are a dual-wielding focused class, with skills that benefit wielding two melee weapons.
+<h3>Strength</h4>
 
-### Strength
-
-#### Beserker
+<h4>Beserker</h4>
 The Beserker is the first of the two Melee Strength subclasses. They are a two-handed focused class, with skills that benefit wielding a two-handed weapon.
-
-#### Knight
+<h4>Knight</h4>
 The Knight is the second of the two Melee Strength subclasses. They are a sword-and-shield focused class, with skills that benefit wielding a sword and shield.
-
-### Intelligence
-
-#### Paladin
+<h3>Intelligence</h3>
+<h4>Paladin</h4>
 The Paladin is the first of the two Melee Intelligence subclasses. They are a support focused class, with skills that buff and heal allied players.
-
-#### Battlemage
+<h4>Battlemage</h4>
 The Battlemage is the second of the two Melee Intelligence subclasses. They are a magic focused class, with skills that enhance their weapon's power and attributes.
-
 </details>
 
 
