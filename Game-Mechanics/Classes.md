@@ -13,7 +13,9 @@ The Melee class has a focus on the Strength stat. <em>This class encompasses bot
 
 <h3>Dexterity</h3>
 <h4>Assassin</h4>
+<p>
 The Assassin is the first of the two Melee Dexterity subclasses. They are a stealth and critical hit focused class, with the ability to turn invisible for a limited amount of time and bonuses to critical hit ratio.
+</p>
 <h4>Duelist</h4>
 The Duelist is the second of the two Melee Dexterity subclasses. They are a dual-wielding focused class, with skills that benefit wielding two melee weapons.
 <h3>Strength</h4>
