@@ -41,7 +41,7 @@ The Bard is the first of the two Ranged Intelligence subclasses. They are a supp
 <h4>Druid</h4>
 The Druid is the second of the two Ranged Intelligence subclasses. They are a magic focused class, with nature skills that enhance their weapon's power and attributes.
 <h3>Dexterity</h3>
-<h4>Marksman<h4>
+<h4>Marksman</h4>
 The Marksman is the first of the two Ranged Dexterity subclasses. They are a stealth and critical hit focused class, with abilities that enhance their aim and guarantee critical hits.
 <h4>Scout</h4>
 The Scout is the second of the two Ranged Dexterity subclasses. They are a mobility focused class, with abilities that enhance their attack speed and mobility.
