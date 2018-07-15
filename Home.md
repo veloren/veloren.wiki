@@ -16,7 +16,7 @@ See here for details and download links for the latest release of Veloren.
 
 See here for a list of Veloren's features and what we're working on right now.
 
-### [Releases](https://gitlab.com/veloren/game/tags)
+### [Past Releases](https://gitlab.com/veloren/game/tags)
 
 See here for a list of past releases.
 
