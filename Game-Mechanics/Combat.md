@@ -50,3 +50,5 @@ When stunned, an entity will fall to the ground and be unable to do anything.
 Every player will start with 0 mana and gain 5 mana every time they train. All classes have a mana pool, and use it to "cast" their skills.
 ## Training
 In every town, there will be a trainer. The player can pay the trainer to "train" them, which will boost their core stats (`str`, `int`, and `dex`) and their mana.
+## XP, Levels, and Skill Points
+There will not be levels, XP, or skill points in this game. Instead, you pay a trainer to level your stats and learn new skills.
