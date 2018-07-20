@@ -9,7 +9,7 @@ Adjacent classes have overlapping skills that allow the player to branch off of 
 <p align="center">
 	<img alt="Melee Skill Tree" src="https://raw.github.com/veloren/game/master/misc/meleeskilltree.png">
 </p>
-The Melee class has a focus on the Strength stat. <em>This class encompasses both rogue-like and warrior-like classes, for simplicity's sake.</em>
+The Melee class has a focus on the Strength stat. <em>This class encompasses both rogue-like and warrior-like classes, for simplicity's sake. Note: Knight needs rework.</em>
 
 <h3>__Dexterity__</h3>
 <h4>Assassin</h4>
