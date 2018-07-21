@@ -10,5 +10,6 @@ Utility Scrolls are an item that allow any class to use the spell it contains. T
 Some examples of Utility Scrolls are:
 - Polymorph
 - Teleport
+
 ## Enchantment Books
 Enchantment Books are an item that allow the player to add the mod it contains to their armor at Enchantment Tables.
