@@ -50,10 +50,15 @@ ar = "x86_64-w64-mingw32-gcc-ar"
 ```
 5. get a Iphlpapi.dll from windows and put it here: `~/.multirust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-pc-windows-gnu/lib`
 	make sure only the I is capital. if you have no windows to get this file, ask in the discord chat
-6. register your runner https://docs.gitlab.com/runner/register/
+6. set your git user and email. runners should never push but they need to merge locally
+```bash
+git config --global user.email "runner@invalid.com"
+git config --global user.name "veloren < your-user-name > runner"
+```
+7. register your runner https://docs.gitlab.com/runner/register/
 	- https://gitlab.com
 	- take the token from: https://gitlab.com/veloren/game/settings/ci_cd
 	- description: veloren < your-user-name >
 	- tags: <none, just press enter>
 	- executor: shell
-7. check of your runner appears here: https://gitlab.com/veloren/game/settings/ci_cd
+8. check of your runner appears here: https://gitlab.com/veloren/game/settings/ci_cd
