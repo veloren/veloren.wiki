@@ -15,3 +15,8 @@ Bosses are not an endgame and have no long-term lasting impact on the game (this
 # Why no linear story?
 
 Linear storylines do not fit well with open-world games, particularly procedural ones and even more so for multi-player games. They unnecessarily restrict players, and effectively prevent players completing stories at once in multi-player. In addition, the procedural system means that developers have almost no direct control over the game world and so have no means to create a story other than to produce stories through the emergent behaviour of the game world.
+
+# Q&As
+
+For more informations about Veloren's world, check our Q&As :
+*  27/07/2018 : [Procedural worlds and user experience](Q_and_A/Procedural worlds and user experience.)
