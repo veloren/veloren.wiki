@@ -19,4 +19,4 @@ Linear storylines do not fit well with open-world games, particularly procedural
 # Q&As
 
 For more informations about Veloren's world, check our Q&As :
-*  27/07/2018 : [Procedural worlds and user experience](Q_and_A/Procedural worlds and user experience.)
+*  27/07/2018 : [Procedural worlds and user experience](Q_and_A/Procedural worlds and user experience)
