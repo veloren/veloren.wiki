@@ -23,3 +23,19 @@ An exception to this are PoCs: A person cannot act as the PoC for more than one 
 # I don't have enough time to be a PoC / working group member. Can I leave?
 
 Yes. If you're lacking in free time, you're encouraged to leave the working group to avoid other developers assuming that your working group has more developers than imagined. Working groups need to be clean, effective development teams. Temporarily leaving a working group is a common practice when developers have little free time.
+
+# What working groups exist?
+
+This is a list of all current working groups.
+
+- `gameplay` *No POC yet*
+
+- `net` *No POC yet*
+
+- `render` *No POC yet*
+
+- `worldgen` *No POC yet*
+
+- `ui` *No POC yet*
+
+- `ux` *No POC yet*
