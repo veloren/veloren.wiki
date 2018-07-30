@@ -2,7 +2,7 @@
 
 A working group is a group of developers that work together, with a particular focus on a specific part of Veloren's development. Working groups exist to bring structure and focus to the development process, as well as giving interested newcomers a person they can contact with their questions.
 
-# How are working groups structures?
+# How are working groups structured?
 
 Working groups are very simple: they are groups of developers, with a single designated 'PoC' (Point of Contact) member that acts to manage and focus the efforts of the group.
 
