@@ -34,7 +34,7 @@ This is a list of all current working groups.
 
 - `render` *No POC yet*
 
-- `worldgen` *No POC yet*
+- `worldgen` *Joshua Barretto* **@zesterer**
 
 - `ui` *No POC yet*
 
