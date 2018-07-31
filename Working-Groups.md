@@ -28,6 +28,10 @@ Yes. If you're lacking in free time, you're encouraged to leave the working grou
 
 This is a list of all current working groups.
 
+## `assets`
+
+- **PoC**: *Justin Shipsey* **@jshipsey**
+
 ## `gameplay`
 
 - **PoC**: *No POC yet*
