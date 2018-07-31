@@ -30,24 +30,26 @@ This is a list of all current working groups.
 
 ## `gameplay`
 
-**PoC**: *No POC yet*
+- **PoC**: *No POC yet*
 
 ## `net`
 
-**PoC**: *No POC yet*
+- **PoC**: *No POC yet*
 
 ## `render`
 
-**PoC**: *No POC yet*
+- **PoC**: *No POC yet*
+
+- *Joshua Barretto* @zesterer
 
 ## `worldgen`
 
-**PoC**: *Joshua Barretto* **@zesterer**
+- **PoC**: *Joshua Barretto* **@zesterer**
 
 ## `ui`
 
-**PoC**: *No POC yet*
+- **PoC**: *No POC yet*
 
 ## `ux`
 
-**PoC**: *Luciano* **@nancok**
+- **PoC**: *Luciano* **@nancok**
