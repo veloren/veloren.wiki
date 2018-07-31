@@ -34,7 +34,7 @@ This is a list of all current working groups.
 
 ## `gameplay`
 
-- **PoC**: *No POC yet*
+- **PoC**: *Calvin Williams* **@kekker-git**
 
 ## `net`
 
