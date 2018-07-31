@@ -31,7 +31,7 @@ By avoiding infinite world, we can store states. If we can store states, we can 
 
 #### Q : Why doesn't it feel right in a multiplayer server based game ?
 
-A : Because every player can't be "the hero" of the world, we want players to feel as adventurers, underdogs, and to create their own way to becomes legends, well at least local legends. By earning villagers trust, love, and a well deserved reputation.
+A : Because every player can't be "the hero" of the world, we want players to feel as adventurers, underdogs, and to create their own way to become legends, well at least local legends. By earning villagers trust, love, and a well deserved reputation.
 
 
 #### Q : And how will a player earn his reputation ?
