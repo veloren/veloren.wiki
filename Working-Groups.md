@@ -38,4 +38,4 @@ This is a list of all current working groups.
 
 - `ui` *No POC yet*
 
-- `ux` *No POC yet*
+- `ux` *Luciano* **@nancok**
