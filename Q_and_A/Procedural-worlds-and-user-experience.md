@@ -21,7 +21,7 @@ By avoiding infinite world, we can store states. If we can store states, we can 
 
 #### Q : Do you have any ideas of what kind interactions we will be able to see in Veloren ?
 
-**A** : I do, but nothing formatted yet, so I think will talk about this later when there's time to really get into it.
+**A** : I do, but nothing formatted yet, so I think I will talk about this later when there's time to really get into it.
 
 
 #### Q : And how do you think it will change the user experience ?
@@ -31,7 +31,7 @@ By avoiding infinite world, we can store states. If we can store states, we can 
 
 #### Q : Why doesn't it feel right in a multiplayer server based game ?
 
-A : Because every player can't be "the hero" of the world, we want players to feel as adventurers, underdogs, and to creates their own way to becomes legends, well at least local legends. By earning villagers trust, love, and a well deserved reputation.
+A : Because every player can't be "the hero" of the world, we want players to feel as adventurers, underdogs, and to create their own way to becomes legends, well at least local legends. By earning villagers trust, love, and a well deserved reputation.
 
 
 #### Q : And how will a player earn his reputation ?
@@ -41,6 +41,6 @@ We want bosses to be able to be real threats to any living thing. That way, you 
 You may even hear villagers talking about you, and who knows, your name could travel further than you do because a traveler that saw your fights.
 But one thing is for sure, if you beat a big enemy, you will change the world forever.
 
-In conclusion, we want Veloren's world to be a real one that does not needs you to evolve, but everything you'll do will change the way it evolves, and make you even prouder of you're impact on the world. (Or not if you fail in your quests).
+In conclusion, we want Veloren's world to be a real one that does not needs you to evolve, but everything you do will change the way it evolves, and make you even prouder of you're impact on the world. (Or not if you fail in your quests).
 
 If you want more details, the full conversation with Veloren's creator will be available soon.
