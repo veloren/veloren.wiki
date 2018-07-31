@@ -52,4 +52,4 @@ This is a list of all current working groups.
 
 ## `ux`
 
-- **PoC**: *Luciano* **@nancok**
+- **PoC**: *Luciano Rodriguez* **@nancok**
