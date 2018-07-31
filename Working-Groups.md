@@ -28,14 +28,26 @@ Yes. If you're lacking in free time, you're encouraged to leave the working grou
 
 This is a list of all current working groups.
 
-- `gameplay` *No POC yet*
+## `gameplay`
 
-- `net` *No POC yet*
+**PoC**: *No POC yet*
 
-- `render` *No POC yet*
+## `net`
 
-- `worldgen` *Joshua Barretto* **@zesterer**
+**PoC**: *No POC yet*
 
-- `ui` *No POC yet*
+## `render`
 
-- `ux` *Luciano* **@nancok**
+**PoC**: *No POC yet*
+
+## `worldgen`
+
+**PoC**: *Joshua Barretto* **@zesterer**
+
+## `ui`
+
+**PoC**: *No POC yet*
+
+## `ux`
+
+**PoC**: *Luciano* **@nancok**
