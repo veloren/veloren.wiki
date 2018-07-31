@@ -38,7 +38,7 @@ This is a list of all current working groups.
 
 ## `render`
 
-- **PoC**: *No POC yet*
+- **PoC**: *Fusha* **@termhn**
 
 - *Joshua Barretto* @zesterer
 
