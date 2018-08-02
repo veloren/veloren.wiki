@@ -17,14 +17,22 @@ This project uses the nightly version of Rust. Once you have rustup installed, r
 rustup default nightly
 ```
 to be sure that you are using the nightly build.
-#### Step 2: Build the project
+#### Step 2: Get the source
+get the source from gitlab and update submodules
+```
+git clone https://gitlab.com/veloren/game.git
+cd game
+git submodule update --init --recursive
+```
+
+#### Step 3: Build the project
 Currently, there are 3 crates (libraries) that you can run: `server-cli`, `headless`, and `voxygen`. To run any of them, open a terminal in their directory (`game/server-cli`, `game/headless`, or `game/voxygen`) and run
 ```
 cargo run
 ```
 Cargo (Rust's dependency manager) will automatically download and compile any dependencies.
 
-#### Step 3: Contribute!
+#### Step 4: Contribute!
 Congratulations! You've built and run the project! Now it's time to start contributing. Fire up your favorite text editor and explore the [[crates|Crates]].
 
 ## TODO: Contributing
