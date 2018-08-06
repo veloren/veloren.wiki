@@ -30,11 +30,11 @@ This is a list of all current working groups.
 
 ## `assets`
 
-- **PoC**: *Justin Shipsey* **@jshipsey**
+- **PoC**: *Justin Shipsey* `@jshipsey`
 
 ## `gameplay`
 
-- **PoC**: *Calvin Williams* **@kekker-git**
+- **PoC**: *Calvin Williams* `@kekker-git`
 
 ## `net`
 
@@ -42,18 +42,22 @@ This is a list of all current working groups.
 
 ## `render`
 
-- **PoC**: *Fusha* **@termhn**
+- **PoC**: *Fusha* `@termhn`
 
-- *Joshua Barretto* @zesterer
+- *Joshua Barretto* `@zesterer`
+
+- *Olivier Pinon* `@opinon`
 
 ## `worldgen`
 
-- **PoC**: *Joshua Barretto* **@zesterer**
+- **PoC**: *Joshua Barretto* `@zesterer`
+
+- *Olivier Pinon* `@opinon`
 
 ## `ui`
 
-- **PoC**: *Olivier Pinon* **@opinon**
+- **PoC**: *Olivier Pinon* `@opinon`
 
 ## `ux`
 
-- **PoC**: *Luciano Rodriguez* **@nancok**
+- **PoC**: *Luciano Rodriguez* `@nancok`
