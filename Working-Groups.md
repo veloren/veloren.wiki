@@ -8,7 +8,7 @@ Working groups are very simple: they are groups of developers, with a single des
 
 # What does a PoC do?
 
-A PoC is responsible for the functioning of the working group. They make sure to streamline the development efforts of the working group, and have the ability to 'yay or nay' import decisions relating to the working group's development. They are also responsible for communicating with other PoCs when the group's development effort is relevant to another working group. A PoCs is not a leader or ruler and does not dictate what members of the group may work on. They exist to coordinate development and assist cooperation, not to rule and cause arguments. If members of their working group disagree with them, they should not attempt to unfairly impose their will upon the group.
+A PoC is responsible for the functioning of the working group. They make sure to streamline the development efforts of the working group, and have the ability to 'yay or nay' important decisions relating to the working group's development. They are also responsible for communicating with other PoCs when the group's development effort is relevant to another working group. A PoCs is not a leader or ruler and does not dictate what members of the group may work on. They exist to coordinate development and assist cooperation, not to rule and cause arguments. If members of their working group disagree with them, they should not attempt to unfairly impose their will upon the group.
 
 # Can I contribute to Veloren if I'm not a member of a working group?
 
