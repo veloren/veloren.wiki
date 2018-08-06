@@ -52,7 +52,7 @@ This is a list of all current working groups.
 
 ## `ui`
 
-- **PoC**: *No POC yet*
+- **PoC**: *Olivier Pinon* **@opinon**
 
 ## `ux`
 
