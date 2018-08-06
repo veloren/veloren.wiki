@@ -28,36 +28,28 @@ Yes. If you're lacking in free time, you're encouraged to leave the working grou
 
 This is a list of all current working groups.
 
-## `assets`
+## `assets` **PoC**: *Justin Shipsey* `@jshipsey`
 
-- **PoC**: *Justin Shipsey* `@jshipsey`
+- *Joshua Barretto* `@zesterer`
 
-## `gameplay`
-
-- **PoC**: *Calvin Williams* `@kekker-git`
+## `gameplay` **PoC**: *Calvin Williams* `@kekker-git`
 
 ## `net`
 
 - **PoC**: *No POC yet*
 
-## `render`
-
-- **PoC**: *Fusha* `@termhn`
+## `render` **PoC**: *Fusha* `@termhn`
 
 - *Joshua Barretto* `@zesterer`
 
 - *Olivier Pinon* `@opinon`
 
-## `worldgen`
-
-- **PoC**: *Joshua Barretto* `@zesterer`
+## `worldgen` **PoC**: *Joshua Barretto* `@zesterer`
 
 - *Olivier Pinon* `@opinon`
 
-## `ui`
+## `ui` **PoC**: *Olivier Pinon* `@opinon`
 
-- **PoC**: *Olivier Pinon* `@opinon`
+## `ux` **PoC**: *Luciano Rodriguez* `@nancok`
 
-## `ux`
-
-- **PoC**: *Luciano Rodriguez* `@nancok`
+- *Joshua Barretto* `@zesterer`
