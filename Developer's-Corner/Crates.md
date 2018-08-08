@@ -1,3 +1,5 @@
+*TODO: Turn this into documentation.*
+
 ## Crates
 Crates are Rust's libraries. They're managed by cargo, with their dependencies and settings being configured in the `Cargo.toml` found in the root directory of each crate.
 This project is designed to be modular, both for ease of developing and with the goal of anyone else being able to use our crates. As such, almost all of the projects components are isolated into their own crates. There are several 'core' components, which define the backend code, and three (soon to be four) frontend crates, which is where the user interfaces with the project.
