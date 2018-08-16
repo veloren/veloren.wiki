@@ -34,3 +34,4 @@ Tests are good! Tests catch logic errors! Tests catch performance problems! Test
 - Try not to code like you're writing C. Use iterators, use higher order functions like `.map()`, `.fold()` and `.all()` and `.any()`.
 - Trait objects should be used as a last resort only
 - Rust has automatic lifetime management. Don't try to manage the lifetimes of your objects at run-time with flags or states. As a general guideline, an object should be 'valid' for its entire lifetime
+- Callbacks are nice, but not as nice as solving the problem without them
