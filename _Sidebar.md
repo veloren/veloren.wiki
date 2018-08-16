@@ -4,6 +4,7 @@
 
 #### Contributing
 - [Introduction](/Developer's-Corner/Introduction)
+- [Good Habits](Developer's-Corner/good-habits)
 - [Crates](/Developer's-Corner/Crates)
 - [Engine Architecture Problems](/Developer's-Corner/Engine-Architecture-Problems)
 - [World Generation And Emergent Behaviour](/Developer's-Corner/World-Generation-And-Emergent-Behaviour)
