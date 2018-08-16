@@ -27,3 +27,10 @@ Rust is strongly-typed for a reason. Make use of it! If you're writing an API, d
 ## Test all the things!
 
 Tests are good! Tests catch logic errors! Tests catch performance problems! Tests catch deadlocks! Tests let us do benchmarks! Add tests! Add them good! Add as many as you can! Become a test-driven legend. Make them meaningful, and make them cover as many use cases as possible.
+
+## A few Rust-specific bits of advice
+
+- Avoid unnecessary mutability wherever you can
+- Try not to code like you're writing C. Use iterators, use higher order functions like `.map()`, `.fold()` and `.all()` and `.any()`.
+- Trait objects should be used as a last resort only
+- Rust has automatic lifetime management. Don't try to manage the lifetimes of your objects at run-time with flags or states. As a general guideline, an object should be 'valid' for its entire lifetime
