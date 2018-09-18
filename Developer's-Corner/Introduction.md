@@ -50,23 +50,26 @@ rustup target add x86_64-pc-windows-gnu
 ```
 (https://stackoverflow.com/a/39184296/4311928)
 
-4. put in `~/.cargo/config` of gitlab-runner user:
+4. To be able to run the test_shader_validity unit test, 
+download glslangValidator from https://github.com/KhronosGroup/glslang/releases and add it to your PATH environment variable.  e.g.: `export PATH=/<glslan>/<directory>/bin:$PATH`
+
+5. put in `~/.cargo/config` of gitlab-runner user:
 ```bash
 [target.x86_64-pc-windows-gnu]
 linker = "x86_64-w64-mingw32-gcc"
 ar = "x86_64-w64-mingw32-gcc-ar"
 ```
-5. get a Iphlpapi.dll from windows and put it here: `~/.multirust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-pc-windows-gnu/lib`
+6. get a Iphlpapi.dll from windows and put it here: `~/.multirust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-pc-windows-gnu/lib`
 	make sure only the I is capital. if you have no windows to get this file, ask in the discord chat
-6. set your git user and email. runners should never push but they need to merge locally
+7. set your git user and email. runners should never push but they need to merge locally
 ```bash
 git config --global user.email "runner@invalid.com"
 git config --global user.name "veloren < your-user-name > runner"
 ```
-7. register your runner https://docs.gitlab.com/runner/register/
+8. register your runner https://docs.gitlab.com/runner/register/
 	- https://gitlab.com
 	- take the token from: https://gitlab.com/veloren/game/settings/ci_cd
 	- description: veloren < your-user-name >
 	- tags: <none, just press enter>
 	- executor: shell
-8. check of your runner appears here: https://gitlab.com/veloren/game/settings/ci_cd
+9. check of your runner appears here: https://gitlab.com/veloren/game/settings/ci_cd
