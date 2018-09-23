@@ -51,7 +51,7 @@ rustup target add x86_64-pc-windows-gnu
 (https://stackoverflow.com/a/39184296/4311928)
 
 4. To be able to run the test_shader_validity unit test, 
-download glslangValidator from https://github.com/KhronosGroup/glslang/releases and add it to your PATH environment variable.  e.g.: `export PATH=/<glslan>/<directory>/bin:$PATH`
+download glslangValidator from https://github.com/KhronosGroup/glslang/releases and add it to your PATH environment variable.  e.g.: `export PATH=/<glslan>/<directory>/bin:$PATH` (https://packages.ubuntu.com/cosmic/glslang-dev)
 
 5. put in `~/.cargo/config` of gitlab-runner user:
 ```bash
