@@ -30,6 +30,7 @@ Tests are good! Tests catch logic errors! Tests catch performance problems! Test
 
 ## A few Rust-specific bits of advice
 
+- Rust takes all existing problems in computer science and reduces them to *ownership problems*. If you can get your ownership model, the rest of the code should slot into place. If it feels like you're trying to swim against the current, it's probably because you've got your ownership structure wrong!
 - Avoid unnecessary mutability wherever you can
 - Try not to code like you're writing C. Use iterators, use higher order functions like `.map()`, `.fold()` and `.all()` and `.any()`.
 - Trait objects should be used as a last resort only
