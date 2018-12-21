@@ -42,11 +42,11 @@ If you have a spare computer or vhost you can help the veloren team by providing
 Follow the following steps on your machine. Keep in mind that this basically allows remote execution of any code on your machine.
 1. Install gitlab runner on your host: https://docs.gitlab.com/runner/install/linux-repository.html
 2. Follow all steps for comiling the project like descriped above. make sure you can compile the code as gitlab-runner user
-3. install gcc crosscompiler for windows, zip and code coverage
+3. install gcc crosscompiler for windows, zip and code coverage and install alsa
 ```bash
 # on ubuntu these packages are requiered
 sudo apt-get install gcc-mingw-w64-x86-64 zip libssl-dev pkg-config cmake zlib1g-dev libncurses5-dev -y
-rustup target add x86_64-pc-windows-gnu
+rustup target add x86_64-pc-windows-gnu alsa libasound2-dev
 ```
 (https://stackoverflow.com/a/39184296/4311928)
 
